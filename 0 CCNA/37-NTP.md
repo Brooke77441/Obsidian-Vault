@@ -50,3 +50,11 @@ R1連到網路
 R1會選最快的回應的當作同步時間的網路(會自動變更)
 手動設定的話在結尾加上prefer就好
 ![[Pasted image 20241214061034.png]]
+show ntp associations
+![[Pasted image 20241214061420.png]]
+有* 代表被選中作為同步時間的IP
+
+show ntp status
+![[Pasted image 20241214061738.png]]
+do show clock detail
+![[Pasted image 20241214061826.png]]
