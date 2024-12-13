@@ -78,4 +78,6 @@ ntp peer
 同層級的設定peer
 ![[Pasted image 20241214064157.png]]
 
-NTP Authentication
+NTP Authentication(驗證)
+![[Pasted image 20241214064759.png]]
+![[Pasted image 20241214064853.png]]
