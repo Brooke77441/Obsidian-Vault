@@ -49,6 +49,7 @@ Secondary servers同時執行server跟client mode
 R1連到網路
 R1會選最快的回應的當作同步時間的網路(會自動變更)
 手動設定的話在結尾加上prefer就好
+ntp server
 ![[Pasted image 20241214061034.png]]
 show ntp associations
 ![[Pasted image 20241214061420.png]]
@@ -81,3 +82,4 @@ ntp peer
 NTP Authentication(驗證)
 ![[Pasted image 20241214064759.png]]
 ![[Pasted image 20241214064853.png]]
+![[Pasted image 20241214064949.png]]
