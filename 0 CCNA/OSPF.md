@@ -9,7 +9,7 @@ Link state: 創造一個connectivity map 網路地圖
 3種版本
 OSPFv1-沒在用
 OSPFv2-for IPv4
-OSPFv3-for IPv也可用在IPv4v4)
+OSPFv3-for IPv6也可用在IPv4v4)
 
 LSAs(Link State Advertisements)
 flood LSAs生成LSDB
