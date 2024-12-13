@@ -160,7 +160,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -173,7 +174,7 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "51c12604faf940fa",
+  "active": "2d5ab2ebe97d9780",
   "lastOpenFiles": [
     "1 圖檔/Pasted image 20241120051909.png",
     "1 圖檔/Pasted image 20241203055202.png",
