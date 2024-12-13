@@ -67,7 +67,15 @@ R3選擇了R1因為R1的層級比較低，離網路比較近
 如果沒有網路沒有NTP server只有clients
 還是可以讓同網路的routers設定同步時間
 ntp master
+R1把自己
 ![[Pasted image 20241214063630.png]]
 127.127.1.1是loopback address:內部設備用的
 lookback address跟loopback interface是不一樣的
-預設的
+預設的ntp master stratum是8
+
+symmetric active mode:
+ntp peer
+同層級的設定peer
+![[Pasted image 20241214064157.png]]
+
+NTP Authentication
