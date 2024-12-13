@@ -44,3 +44,9 @@ NTP servers離reference clock越遠stratum越高
 ![[Pasted image 20241210082655.png]]
 Secondary servers同時執行server跟client mode
 ![[Pasted image 20241210082948.png]]
+
+#### NTP Configuration
+R1連到網路
+R1會選最快的回應的當作同步時間的網路(會自動變更)
+手動設定的話在結尾加上prefer就好
+![[Pasted image 20241214061034.png]]
