@@ -61,3 +61,8 @@ do show clock detail
 設定R2把R1當作reference
 然後R2的stratum層級+1
 ![[Pasted image 20241214062651.png]]
+設定R3把R1+R2當作reference
+R3選擇了R1因為R1的層級比較低，離網路比較近
+![[Pasted image 20241214062936.png]]
+如果沒有網路沒有NTP server只有clients
+還是可以讓同網路的routers
