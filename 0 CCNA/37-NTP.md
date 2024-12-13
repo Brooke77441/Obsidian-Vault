@@ -65,4 +65,9 @@ do show clock detail
 R3選擇了R1因為R1的層級比較低，離網路比較近
 ![[Pasted image 20241214062936.png]]
 如果沒有網路沒有NTP server只有clients
-還是可以讓同網路的routers
+還是可以讓同網路的routers設定同步時間
+ntp master
+![[Pasted image 20241214063630.png]]
+127.127.1.1是loopback address:內部設備用的
+lookback address跟loopback interface是不一樣的
+預設的
