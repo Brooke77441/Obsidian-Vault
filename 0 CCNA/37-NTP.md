@@ -1,0 +1,46 @@
+network time protocol
+每個裝置都有internal clock
+預設時區是UTC(coordinated universal time)
+show clock
+show clock detail
+預設是用內建的hardware calendar(不太準)
+![[Pasted image 20241210080415.png]]
+clock set
+calendar set
+指令用privileged-exec mode不是global config
+![[Pasted image 20241210080831.png]]
+
+![[Pasted image 20241210081305.png]]
+SYNTAX:
+![[Pasted image 20241210081634.png]]
+#### 同步
+software clock跟hardware calendar可以分開設定不過沒人會這樣做，都會設成同步
+clock update-calendar (calendarg設成clock)
+clock read-calendar (clock設成calendar)
+![[Pasted image 20241210081344.png]]
+#### 設定時區
+clock timezone
+![[Pasted image 20241210081445.png]]
+
+夏季時間
+clock summer-time
+![[Pasted image 20241210081523.png]]
+
+### NTP
+同步網路時間
+![[Pasted image 20241210081944.png]]
+windowsCMD
+![[Pasted image 20241210082018.png]]
+NTP servers也可以是clients
+NTP servers離reference clock越遠stratum越高
+**NTP使用UDP port123**
+![[Pasted image 20241210082143.png]]
+**Reference clocks**
+![[Pasted image 20241210082234.png]]
+**reference clocks是stratum0(第0層)**
+第一層stratum1 同時也是primary servers
+![[Pasted image 20241210082846.png]]
+最多15層超過就不可靠
+![[Pasted image 20241210082655.png]]
+Secondary servers同時執行server跟client mode
+![[Pasted image 20241210082948.png]]
