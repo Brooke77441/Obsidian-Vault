@@ -58,3 +58,6 @@ show ntp status
 ![[Pasted image 20241214061738.png]]
 do show clock detail
 ![[Pasted image 20241214061826.png]]
+設定R2把R1當作reference
+然後R2的stratum層級+1
+![[Pasted image 20241214062651.png]]
