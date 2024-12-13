@@ -144,16 +144,27 @@
               "icon": "lucide-list",
               "title": "CCNA 的大綱"
             }
+          },
+          {
+            "id": "51c12604faf940fa",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:開啟快速切換": false,
       "graph:查看關聯圖": false,
       "canvas:建立新畫布": false,
@@ -164,22 +175,23 @@
   },
   "active": "2d5ab2ebe97d9780",
   "lastOpenFiles": [
+    "1 圖檔/Pasted image 20241120051909.png",
+    "1 圖檔/Pasted image 20241203055202.png",
+    "1 圖檔/Pasted image 20241203055701.png",
+    "1 圖檔/Pasted image 20241203061224.png",
+    "1 圖檔/Pasted image 20241203061449.png",
+    "0 CCNA/STP.md",
     "0 CCNA/37-NTP.md",
-    "Pasted image 20241210082948.png",
-    "Pasted image 20241210082846.png",
-    "Pasted image 20241210082655.png",
-    "Pasted image 20241210082234.png",
-    "Pasted image 20241210082143.png",
-    "Pasted image 20241210082018.png",
-    "Pasted image 20241210081944.png",
-    "Pasted image 20241210081634.png",
-    "Pasted image 20241210081523.png",
-    "Pasted image 20241210081445.png",
+    "1 圖檔/Pasted image 20241210082948.png",
+    "1 圖檔/Pasted image 20241210082846.png",
+    "1 圖檔/Pasted image 20241210082655.png",
+    "1 圖檔/Pasted image 20241210082234.png",
+    "1 圖檔/Pasted image 20241210082143.png",
+    "1 圖檔/Pasted image 20241210082018.png",
     "0 CCNA/CDP&LLDP.md",
     "0 CCNA/IPv6.md",
     "0 CCNA/FHRPs.md",
     "0 CCNA/TCP&UDP.md",
-    "0 CCNA/STP.md",
     "0 CCNA/OSPF.md",
     "未命名.md",
     "未命名",
