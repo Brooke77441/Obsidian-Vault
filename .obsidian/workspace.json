@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/37-NTP.md",
+                "file": "Interview.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "37-NTP"
+              "title": "Interview"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "Interview"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -203,11 +202,11 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "d51c8d9cc06710f5",
+  "active": "2d5ab2ebe97d9780",
   "lastOpenFiles": [
-    "0 CCNA/38-DNS.md",
-    "Interview.md",
     "0 CCNA/37-NTP.md",
+    "Interview.md",
+    "0 CCNA/38-DNS.md",
     "0 CCNA/STP.md",
     "0 CCNA/TCP&UDP.md",
     "1 圖檔/Pasted image 20241214061034.png",
