@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IP.md",
+                "file": "0 CCNA/CDP&LLDP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IP"
+              "title": "CDP&LLDP"
             }
           }
         ],
@@ -162,9 +162,9 @@
   },
   "active": "0d45130753612b51",
   "lastOpenFiles": [
+    "IP.md",
     "IMG_9169.jpeg",
     "0 CCNA/OSPF.md",
-    "IP.md",
     "Interview.md",
     "0 CCNA/STP.md",
     "0 CCNA/37-NTP.md",
@@ -181,7 +181,6 @@
     "1 圖檔/Pasted image 20241214064853.png",
     "1 圖檔/Pasted image 20241214061826.png",
     "1 圖檔/Pasted image 20241214064759.png",
-    "1 圖檔/Pasted image 20241214061738.png",
     "0 CCNA/38-DNS.md",
     "/Interview.md",
     "/0 CCNA/38-DNS.md",
