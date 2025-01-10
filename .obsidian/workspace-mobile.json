@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Interview"
             }
+          },
+          {
+            "id": "0d45130753612b51",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IP.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IP"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -145,16 +160,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b955f7e6fa45e06e",
+  "active": "0d45130753612b51",
   "lastOpenFiles": [
-    "0 CCNA/STP.md",
+    "IMG_9169.jpeg",
     "0 CCNA/OSPF.md",
+    "IP.md",
+    "Interview.md",
+    "0 CCNA/STP.md",
     "0 CCNA/37-NTP.md",
     "0 CCNA/CDP&LLDP.md",
     "0 CCNA/IPv6.md",
     "0 CCNA/TCP&UDP.md",
     "0 CCNA/FHRPs.md",
-    "Interview.md",
     "1 圖檔/Pasted image 20241214064949.png",
     "1 圖檔/Pasted image 20241214061420.png",
     "1 圖檔/Pasted image 20241214063630.png",
