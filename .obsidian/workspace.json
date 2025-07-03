@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "IPv6"
             }
+          },
+          {
+            "id": "6cacce12f3f9381b",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.8.10"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.8.10"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -40,7 +53,8 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
+                "sortOrder": "alphabetical",
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "檔案瀏覽器"
@@ -174,7 +188,7 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "2d5ab2ebe97d9780",
+  "active": "6cacce12f3f9381b",
   "lastOpenFiles": [
     "0 CCNA/OSPF.md",
     "0 CCNA/STP.md",
