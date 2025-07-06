@@ -14,7 +14,8 @@ UDP port514 = Syslog server
 
 ![[Pasted image 20250707013649.png]]
 
-#### CLI
+CLI
+![[Pasted image 20250707015209.png]]
 ![[Pasted image 20250707014838.png]]
 ![[Pasted image 20250707014736.png]]
 時間有datetime跟uptime兩種
@@ -22,3 +23,6 @@ uptime就是看運行多久，通常比較少用
 
 時間跟SEQ序號列預設都不會開要自己設定
 ![[Pasted image 20250707014325.png]]
+
+Terminal monitor要自己開
+![[Pasted image 20250707015355.png]]
