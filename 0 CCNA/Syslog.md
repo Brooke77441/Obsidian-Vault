@@ -5,3 +5,5 @@
 ![[Pasted image 20250706181336.png]]
 
 ![[Pasted image 20250706182013.png]]
+
+![[Pasted image 20250706182529.png]]
