@@ -48,7 +48,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,10 +202,10 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "e9f77a34bc215315",
+  "active": "6cacce12f3f9381b",
   "lastOpenFiles": [
-    "0 CCNA/IPv6.md",
     "0 CCNA/NAT.md",
+    "0 CCNA/IPv6.md",
     "0 CCNA/OSPF.md",
     "0 CCNA/STP.md",
     "IP.md",
