@@ -26,3 +26,5 @@ uptime就是看運行多久，通常比較少用
 
 Terminal monitor要自己開
 ![[Pasted image 20250707015355.png]]
+同步
+![[Pasted image 20250707015534.png]]
