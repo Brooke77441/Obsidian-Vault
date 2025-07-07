@@ -40,4 +40,18 @@ Active Mode:
 ## Cisco IOS File System
 
 ![[Pasted image 20250707231124.png]]
-show file systems
+show file systems 
+
+![[Pasted image 20250707231255.png]]
+K9表示支持加密功能像SSH
+show version
+show flash
+
+![[Pasted image 20250707231352.png]]
+用TFTP貼檔案
+
+![[Pasted image 20250707231447.png]]
+升版本boot system
+存檔 write memory
+重開 reload
+![[Pasted image 20250707231548.png]]
