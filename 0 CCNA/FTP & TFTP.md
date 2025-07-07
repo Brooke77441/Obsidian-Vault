@@ -21,7 +21,18 @@ SFTP是另一個新的protocol 無關
 FTP比TFTP能做到更多事，EX:可以看有什麼檔案
 
 ![[Pasted image 20250707230009.png]]
-FTP Control (TCP20)
+FTP Control Connections (TCP20)
 在建立TCP之後
 
-FTP  Data
+FTP  Data Connections (TCP21)
+在跑Data連接時Control連接也同時在跑沒有關
+Active Mode:
+![[Pasted image 20250707230434.png]]
+預設的
+Server發起的
+
+
+Active Mode:
+![[Pasted image 20250707230635.png]]
+客戶端發起的
+
