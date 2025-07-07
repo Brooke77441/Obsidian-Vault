@@ -31,8 +31,13 @@ Active Mode:
 預設的
 Server發起的
 
-
 Active Mode:
 ![[Pasted image 20250707230635.png]]
 客戶端發起的
 
+![[Pasted image 20250707230942.png]]
+
+## Cisco IOS File System
+
+![[Pasted image 20250707231124.png]]
+show file systems
