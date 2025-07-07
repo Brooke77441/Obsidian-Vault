@@ -49,9 +49,12 @@ show flash
 
 ![[Pasted image 20250707231352.png]]
 用TFTP貼檔案
+copy tftp: flash:
 
 ![[Pasted image 20250707231447.png]]
 升版本boot system
 存檔 write memory
 重開 reload
 ![[Pasted image 20250707231548.png]]
+
+![[Pasted image 20250707231643.png]]
