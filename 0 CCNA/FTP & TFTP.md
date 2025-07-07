@@ -13,3 +13,15 @@ TFTP其實只有第一次傳輸的Des是用69port，Source是隨機的，傳過�
 
 ## FTP
 
+![[Pasted image 20250707225643.png]]
+FTP control用port21 data用port20
+有帳密、沒加密
+FTPS=+SSH的加密版本
+SFTP是另一個新的protocol 無關
+FTP比TFTP能做到更多事，EX:可以看有什麼檔案
+
+![[Pasted image 20250707230009.png]]
+FTP Control (TCP20)
+在建立TCP之後
+
+FTP  Data
