@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/TFTP.md",
+                "file": "0 CCNA/FTP & TFTP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TFTP"
+              "title": "FTP & TFTP"
             }
           }
         ],
@@ -206,8 +206,10 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "Pasted image 20250707221741.png",
+    "Pasted image 20250707221618.png",
     "PORT.md",
-    "0 CCNA/TFTP.md",
+    "0 CCNA/FTP & TFTP.md",
     "1 圖檔/Pasted image 20250707020740.png",
     "Interview.md",
     "IMG_9169.jpeg",
@@ -223,7 +225,6 @@
     "0 CCNA/TCP&UDP.md",
     "1 圖檔/Pasted image 20250707014838.png",
     "1 圖檔/Pasted image 20250707014736.png",
-    "1 圖檔/Pasted image 20250707014325.png",
     "0 CCNA/Wtf.md",
     "0 CCNA/IPv6.md",
     "0 CCNA/OSPF.md",
