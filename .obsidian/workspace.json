@@ -11,14 +11,12 @@
             "id": "f75f9a06c9f3876b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "0 CCNA/Syslog.md",
-                "mode": "source",
-                "source": false
+                "file": "1 圖檔/Pasted image 20250707231255.png"
               },
-              "icon": "lucide-file",
-              "title": "Syslog"
+              "icon": "lucide-image",
+              "title": "Pasted image 20250707231255"
             }
           }
         ]
@@ -174,21 +172,21 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "f75f9a06c9f3876b",
+  "active": "50cb1c91fc9570a8",
   "lastOpenFiles": [
+    "0 CCNA/Syslog.md",
     "0 CCNA/NAT.md",
     "0 CCNA/STP.md",
     "0 CCNA/TCP&UDP.md",
-    "0 CCNA/Syslog.md",
     "0 CCNA/OSPF.md",
     "0 CCNA/37-NTP.md",
     "2025-07-10.md",
     "0 CCNA/FTP & TFTP.md",
-    "Pasted image 20250707231643.png",
-    "Pasted image 20250707231548.png",
-    "Pasted image 20250707231447.png",
-    "Pasted image 20250707231352.png",
-    "Pasted image 20250707231255.png",
+    "1 圖檔/Pasted image 20250707231643.png",
+    "1 圖檔/Pasted image 20250707231548.png",
+    "1 圖檔/Pasted image 20250707231447.png",
+    "1 圖檔/Pasted image 20250707231352.png",
+    "1 圖檔/Pasted image 20250707231255.png",
     "1 圖檔/Pasted image 20250707231124.png",
     "1 圖檔/Pasted image 20250707231036.png",
     "1 圖檔/Pasted image 20250707230942.png",
