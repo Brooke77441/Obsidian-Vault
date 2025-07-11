@@ -11,12 +11,14 @@
             "id": "f75f9a06c9f3876b",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "1 圖檔/Pasted image 20250707231255.png"
+                "file": "0 CCNA/Syslog.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20250707231255"
+              "icon": "lucide-file",
+              "title": "Syslog"
             }
           }
         ]
@@ -172,11 +174,14 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "50cb1c91fc9570a8",
+  "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
-    "0 CCNA/Syslog.md",
-    "0 CCNA/NAT.md",
     "0 CCNA/STP.md",
+    "0 CCNA/CDP&LLDP.md",
+    "0 CCNA/38-DNS.md",
+    "0 CCNA/Syslog.md",
+    "1 圖檔/Pasted image 20250707231255.png",
+    "0 CCNA/NAT.md",
     "0 CCNA/TCP&UDP.md",
     "0 CCNA/OSPF.md",
     "0 CCNA/37-NTP.md",
@@ -186,7 +191,6 @@
     "1 圖檔/Pasted image 20250707231548.png",
     "1 圖檔/Pasted image 20250707231447.png",
     "1 圖檔/Pasted image 20250707231352.png",
-    "1 圖檔/Pasted image 20250707231255.png",
     "1 圖檔/Pasted image 20250707231124.png",
     "1 圖檔/Pasted image 20250707231036.png",
     "1 圖檔/Pasted image 20250707230942.png",
@@ -198,8 +202,6 @@
     "IP.md",
     "0 CCNA/Wtf.md",
     "0 CCNA/IPv6.md",
-    "0 CCNA/38-DNS.md",
-    "0 CCNA/CDP&LLDP.md",
     "未命名",
     "0 CCNA/Rapid STP.md",
     "未命名.canvas",
