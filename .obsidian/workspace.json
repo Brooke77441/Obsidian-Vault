@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/Syslog.md",
+                "file": "0 CCNA/QoS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Syslog"
+              "title": "QoS"
             }
           }
         ]
@@ -176,10 +176,14 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "Pasted image 20250711171811.png",
+    "Pasted image 20250711171758.png",
+    "Pasted image 20250711171749.png",
+    "0 CCNA/Syslog.md",
+    "0 CCNA/QoS.md",
     "0 CCNA/STP.md",
     "0 CCNA/CDP&LLDP.md",
     "0 CCNA/38-DNS.md",
-    "0 CCNA/Syslog.md",
     "1 圖檔/Pasted image 20250707231255.png",
     "0 CCNA/NAT.md",
     "0 CCNA/TCP&UDP.md",
@@ -195,8 +199,6 @@
     "1 圖檔/Pasted image 20250707231036.png",
     "1 圖檔/Pasted image 20250707230942.png",
     "0 CCNA/FHRPs.md",
-    "1 圖檔/Pasted image 20250707230635.png",
-    "1 圖檔/Pasted image 20250707230434.png",
     "PORT.md",
     "Interview.md",
     "IP.md",
