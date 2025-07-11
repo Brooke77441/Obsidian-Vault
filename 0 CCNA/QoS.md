@@ -16,6 +16,7 @@ power policing:預防PD有太多電力
 封包先進先出FIFO，太多封包在排隊排出去的就會掉包
 Tail drop會導致TCP global synchronization
 ![[Pasted image 20250711173847.png]]
+排隊太多>掉包>重新發包>降速>調加速度>網路再度阻塞
 ![[Pasted image 20250711171749.png]]
 ![[Pasted image 20250711171925.png]]
 ![[Pasted image 20250711172036.png]]
