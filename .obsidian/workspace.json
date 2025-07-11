@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/OSPF.md",
+                "file": "0 CCNA/Syslog.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OSPF"
+              "title": "Syslog"
             }
           }
         ]
@@ -176,10 +176,10 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "0 CCNA/OSPF.md",
     "0 CCNA/Syslog.md",
     "0 CCNA/TCP&UDP.md",
     "0 CCNA/STP.md",
-    "0 CCNA/OSPF.md",
     "0 CCNA/37-NTP.md",
     "2025-07-10.md",
     "0 CCNA/FTP & TFTP.md",
