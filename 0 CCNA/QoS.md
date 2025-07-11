@@ -11,8 +11,11 @@ power policing:預防PD有太多電力
 ![[Pasted image 20250711173055.png]]
 ## QoS
 ![[Pasted image 20250711173232.png]]
-避免不同功能的流量搶頻寬，透過QoS
-### Tail Drop
+避免不同功能的流量搶頻寬，透過QoS來處理不同種類的封包
+### Queuing-Tail Drop
+封包先進先出FIFO，太多封包在排隊排出去的就會掉包
+Tail drop會導致TCP global synchronization
+![[Pasted image 20250711173847.png]]
 ![[Pasted image 20250711171749.png]]
 ![[Pasted image 20250711171925.png]]
 ![[Pasted image 20250711172036.png]]
