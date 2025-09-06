@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PORT.md",
+                "file": "0 CCNA/CHAT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PORT"
+              "title": "CHAT"
             }
           }
         ]
@@ -176,6 +176,7 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "PORT.md",
     "0 CCNA/CHAT.md",
     "0 CCNA/STP.md",
     "0 CCNA/QoS.md",
@@ -191,7 +192,6 @@
     "1 圖檔/Pasted image 20250711172428.png",
     "1 圖檔/Pasted image 20250711172359.png",
     "IP.md",
-    "PORT.md",
     "0 CCNA/Syslog.md",
     "0 CCNA/CDP&LLDP.md",
     "0 CCNA/38-DNS.md",
