@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/IPv6.md",
+                "file": "0 CCNA/CHAT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IPv6"
+              "title": "CHAT"
             }
           }
         ]
@@ -165,9 +165,17 @@
   },
   "active": "0d45130753612b51",
   "lastOpenFiles": [
+    "0 CCNA/Syslog.md",
+    "Pasted image 20250711180053.png",
+    "/Pasted image 20250711180053.png",
+    "/0 CCNA/QoS.md",
+    "/0 CCNA/CHAT.md",
+    "0 CCNA/CHAT.md",
+    "/0 CCNA",
+    "0 CCNA/NAT.md",
+    "0 CCNA/IPv6.md",
     "0 CCNA/FHRPs.md",
     "0 CCNA/OSPF.md",
-    "0 CCNA/Syslog.md",
     "0 CCNA/STP.md",
     "0 CCNA/QoS.md",
     "0 CCNA/CDP&LLDP.md",
@@ -179,16 +187,10 @@
     "1 圖檔/Pasted image 20250711172428.png",
     "1 圖檔/Pasted image 20250707231447.png",
     "1 圖檔/Pasted image 20250707231352.png",
-    "1 圖檔/Pasted image 20250711172809.png",
-    "1 圖檔/Pasted image 20250711173022.png",
     "/1 圖檔",
-    "/0 CCNA/QoS.md",
-    "/0 CCNA",
     "0 CCNA/Wtf.md",
     "0 CCNA/37-NTP.md",
-    "0 CCNA/NAT.md",
     "0 CCNA/TCP&UDP.md",
-    "0 CCNA/IPv6.md",
     "1234",
     "/0 CCNA/NAT.md",
     "0 CCNA/38-DNS.md",
