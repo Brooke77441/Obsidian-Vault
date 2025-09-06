@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/QoS.md",
+                "file": "0 CCNA/STP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QoS"
+              "title": "STP"
             }
           }
         ]
@@ -176,9 +176,9 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "0 CCNA/QoS.md",
     "Pasted image 20250711180053.png",
     "0 CCNA/OSPF.md",
-    "0 CCNA/QoS.md",
     "1 圖檔/Pasted image 20250711174356.png",
     "1 圖檔/Pasted image 20250711173847.png",
     "1 圖檔/Pasted image 20250711173232.png",
@@ -188,7 +188,6 @@
     "1 圖檔/Pasted image 20250711172809.png",
     "1 圖檔/Pasted image 20250711172428.png",
     "1 圖檔/Pasted image 20250711172359.png",
-    "IMG_9169.jpeg",
     "IP.md",
     "PORT.md",
     "0 CCNA/Syslog.md",
