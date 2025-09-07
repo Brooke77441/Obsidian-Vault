@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PORT.md",
+                "file": "0 CCNA/自動化工具.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PORT"
+              "title": "自動化工具"
             }
           }
         ]
@@ -176,6 +176,7 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "PORT.md",
     "0 CCNA/自動化工具.md",
     "Pasted image 20250907224336.png",
     "未命名.md",
@@ -191,7 +192,6 @@
     "Pasted image 20250907171605.png",
     "Pasted image 20250907171508.png",
     "Pasted image 20250907171446.png",
-    "PORT.md",
     "0 CCNA/STP.md",
     "0 CCNA/QoS.md",
     "0 CCNA/OSPF.md",
