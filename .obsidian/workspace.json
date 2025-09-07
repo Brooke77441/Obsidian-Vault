@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/CHAT.md",
+                "file": "0 CCNA/JSON.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CHAT"
+              "title": "JSON"
             }
           }
         ]
@@ -176,8 +176,11 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
-    "PORT.md",
+    "Pasted image 20250907171508.png",
+    "Pasted image 20250907171446.png",
     "0 CCNA/CHAT.md",
+    "0 CCNA/JSON.md",
+    "PORT.md",
     "0 CCNA/STP.md",
     "0 CCNA/QoS.md",
     "Pasted image 20250711180053.png",
@@ -190,7 +193,6 @@
     "1 圖檔/Pasted image 20250711172844.png",
     "1 圖檔/Pasted image 20250711172809.png",
     "1 圖檔/Pasted image 20250711172428.png",
-    "1 圖檔/Pasted image 20250711172359.png",
     "IP.md",
     "0 CCNA/Syslog.md",
     "0 CCNA/CDP&LLDP.md",
