@@ -24,3 +24,9 @@
     - `"key": value` → Key-Value pair
 ![[Pasted image 20250907171446.png]]
 ![[Pasted image 20250907171508.png]]
+
+QUIZ:
+![[Pasted image 20250907171605.png]]
+![[Pasted image 20250907171659.png]]
+![[Pasted image 20250907171627.png]]
+![[Pasted image 20250907171638.png]]
