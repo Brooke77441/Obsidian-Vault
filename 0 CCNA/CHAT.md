@@ -126,12 +126,12 @@ Router# ping 8.8.8.8
 
 ## **4️⃣ Wi-Fi 加密**
 
-|名稱|類型 / 備註|
-|---|---|
-|WEP|RC4，不安全，64/128 bits|
-|WPA|TKIP，暫時加密，仍舊弱|
-|WPA2|AES / CCMP，現行標準|
-|WPA3|SAE，最新標準|
+| 名稱   | 類型 / 備註             |
+| ---- | ------------------- |
+| WEP  | RC4，不安全，64/128 bits |
+| WPA  | TKIP，暫時加密，仍舊弱       |
+| WPA2 | AES-256 / CCMP，現行標準 |
+| WPA3 | SAE，最新標準            |
 
 > 記憶法：**WEP → WPA → WPA2 → WPA3**, TKIP → AES → SAE
 
