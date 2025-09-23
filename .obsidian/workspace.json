@@ -11,14 +11,12 @@
             "id": "f75f9a06c9f3876b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "0 CCNA/JSON.md",
-                "mode": "source",
-                "source": false
+                "file": "IMG_9169.jpeg"
               },
-              "icon": "lucide-file",
-              "title": "JSON"
+              "icon": "lucide-image",
+              "title": "IMG_9169"
             }
           }
         ]
@@ -177,6 +175,9 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "Interview.md",
+    "IP.md",
+    "0 CCNA/JSON.md",
     "0 CCNA/自動化工具.md",
     "0 CCNA/IPv6 必背.md",
     "0 CCNA/CHAT.md",
@@ -186,8 +187,6 @@
     "Pasted image 20250923234453.png",
     "Pasted image 20250711180053.png",
     "Pasted image 20250907171446.png",
-    "IP.md",
-    "Interview.md",
     "IMG_9169.jpeg",
     "0 CCNA/FHRPs.md",
     "0 CCNA/OSPF.md",
@@ -195,7 +194,6 @@
     "PORT.md",
     "Pasted image 20250907224336.png",
     "未命名.md",
-    "0 CCNA/JSON.md",
     "Pasted image 20250907213757.png",
     "未命名",
     "Pasted image 20250907174321.png",
