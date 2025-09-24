@@ -11,12 +11,14 @@
             "id": "f75f9a06c9f3876b",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "IMG_9169.jpeg"
+                "file": "0 CCNA/STP.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "IMG_9169"
+              "icon": "lucide-file",
+              "title": "STP"
             }
           }
         ]
@@ -175,6 +177,7 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "IMG_9169.jpeg",
     "Interview.md",
     "IP.md",
     "0 CCNA/JSON.md",
@@ -187,7 +190,6 @@
     "Pasted image 20250923234453.png",
     "Pasted image 20250711180053.png",
     "Pasted image 20250907171446.png",
-    "IMG_9169.jpeg",
     "0 CCNA/FHRPs.md",
     "0 CCNA/OSPF.md",
     "0 CCNA/虛擬化.md",
