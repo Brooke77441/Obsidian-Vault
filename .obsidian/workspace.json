@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/IPv6 必背.md",
+                "file": "0 CCNA/PLANE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IPv6 必背"
+              "title": "PLANE"
             }
           }
         ]
@@ -177,12 +177,14 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
+    "0 CCNA/CHAT.md",
+    "0 CCNA/PLANE.md",
+    "0 CCNA/IPv6 必背.md",
     "0 CCNA/Layer 2 Security.md",
     "0 CCNA/ACL.md",
     "0 CCNA/NAT.md",
     "0 CCNA/37-NTP.md",
     "0 CCNA/38-DNS.md",
-    "0 CCNA/CHAT.md",
     "0 CCNA/CDP&LLDP.md",
     "0 CCNA/自動化工具.md",
     "Pasted image 20250711180053.png",
@@ -192,7 +194,6 @@
     "0 CCNA/STP.md",
     "Interview.md",
     "0 CCNA/JSON.md",
-    "0 CCNA/IPv6 必背.md",
     "0 CCNA/IPv6.md",
     "Pasted image 20250923234531.png",
     "Pasted image 20250923234453.png",
@@ -213,7 +214,6 @@
     "2025-07-10.md",
     "0 CCNA/FTP & TFTP.md",
     "0 CCNA/Wtf.md",
-    "0 CCNA/Rapid STP.md",
     "未命名.canvas",
     "CCNA/未命名.canvas",
     "1 圖檔",
