@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/ACL.md",
+                "file": "0 CCNA/Layer 2 Security.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ACL"
+              "title": "Layer 2 Security"
             }
           }
         ]
@@ -177,13 +177,13 @@
   },
   "active": "f75f9a06c9f3876b",
   "lastOpenFiles": [
-    "0 CCNA/NAT.md",
     "0 CCNA/ACL.md",
+    "0 CCNA/NAT.md",
     "0 CCNA/37-NTP.md",
     "0 CCNA/38-DNS.md",
     "0 CCNA/CHAT.md",
     "0 CCNA/CDP&LLDP.md",
-    "0 CCNA/真的很難記.md",
+    "0 CCNA/Layer 2 Security.md",
     "0 CCNA/自動化工具.md",
     "Pasted image 20250711180053.png",
     "Pasted image 20250907171446.png",
