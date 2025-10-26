@@ -66,3 +66,78 @@ SW1(config-if)# ip dhcp snooping limit rate 10
 ### 🧾 驗證指令（必背兩個）
 
 `show ip dhcp snooping show ip dhcp snooping binding`
+## 📘 DAI 
+
+假設環境：
+
+`DHCP Server → SW1 → PC`
+
+### ✅ 基本設定步驟：
+
+1️⃣ 開啟 DHCP Snooping（DAI 依賴這個）
+SW1(config)# ip dhcp snooping
+SW1(config)# ip dhcp snooping vlan 10
+2️⃣ 開啟 DAI 保護的 VLAN
+SW1(config)# ip arp inspection vlan 10
+3️⃣ 設定信任介面（通往其他 switch 或 DHCP server）
+SW1(config-if)# interface gigabitEthernet 0/1
+SW1(config-if)# ip arp inspection trust
+4️⃣ （選擇性）限制非信任埠的 ARP 封包速率
+SW1(config-if)# interface gigabitEthernet 0/2
+SW1(config-if)# ip arp inspection limit rate 15
+### 🧾驗證指令（CCNA 會考的 show）
+show ip arp inspection
+show ip arp inspection vlan
+show ip arp inspection statistics
+show ip dhcp snooping binding
+
+## 🧩 Port Security 
+
+## ⚙️ 二、設定步驟（這幾行一定要背）
+
+
+`# 1️⃣ 介面要先設成 access mode（Port Security 不能用在 trunk） SW1(config)# interface fastEthernet 0/1 SW1(config-if)# switchport mode access  # 2️⃣ 啟用 Port Security SW1(config-if)# switchport port-security  # 3️⃣ 限制最多允許的 MAC 數量（預設是 1） SW1(config-if)# switchport port-security maximum 1  # 4️⃣ 啟用 Sticky MAC（自動學習並綁定） SW1(config-if)# switchport port-security mac-address sticky  # 5️⃣ 選擇違規模式（Violation Mode） SW1(config-if)# switchport port-security violation {protect | restrict | shutdown}`
+
+---
+
+## 🧠 三、違規模式（CCNA 必考！）
+
+|模式|封包是否丟掉|記錄 Log|介面是否關閉|備註|
+|---|---|---|---|---|
+|**Protect**|✅ 丟掉|❌ 不記錄|❌ 不關|最輕微，幾乎沒反應|
+|**Restrict**|✅ 丟掉|✅ 有 log + SNMP trap|❌ 不關|比 protect 強|
+|**Shutdown**|✅ 丟掉|✅ 有 log|✅ 介面 down (err-disabled)|預設模式|
+
+📌 **CCNA 考題常問：**
+
+> Default violation mode 是哪一個？  
+> ✅ 答：**Shutdown**
+
+---
+
+## 🧾 四、驗證指令（一定要會）
+
+`show port-security show port-security interface fa0/1 show running-config interface fa0/1`
+
+---
+
+## 🧹 五、修復方式（遇到 Shutdown 模式被關）
+
+如果介面被封鎖（err-disabled）：
+
+`SW1(config)# interface fa0/1 SW1(config-if)# shutdown SW1(config-if)# no shutdown`
+
+（或用全域指令讓 switch 自動復原 ↓）
+
+`SW1(config)# errdisable recovery cause psecure-violation SW1(config)# errdisable recovery interval 30`
+
+---
+
+## 🧩 六、CCNA 實戰例題（LAB 常見）
+
+🔹 題目示例：  
+「允許介面 Fa0/1 只接受一台 PC，若有第二台裝置接入則停用該埠。」
+
+✅ 正確設定：
+
+`int fa0/1  switchport mode access  switchport port-security  switchport port-security maximum 1  switchport port-security violation shutdown`
