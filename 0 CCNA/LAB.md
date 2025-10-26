@@ -96,10 +96,21 @@ show ip dhcp snooping binding
 ## ⚙️ 二、設定步驟（這幾行一定要背）
 
 
-`# 1️⃣ 介面要先設成 access mode（Port Security 不能用在 trunk） SW1(config)# interface fastEthernet 0/1 SW1(config-if)# switchport mode access  # 2️⃣ 啟用 Port Security SW1(config-if)# switchport port-security  # 3️⃣ 限制最多允許的 MAC 數量（預設是 1） SW1(config-if)# switchport port-security maximum 1  # 4️⃣ 啟用 Sticky MAC（自動學習並綁定） SW1(config-if)# switchport port-security mac-address sticky  # 5️⃣ 選擇違規模式（Violation Mode） SW1(config-if)# switchport port-security violation {protect | restrict | shutdown}`
+1️⃣ 介面要先設成 access mode（Port Security 不能用在 trunk）
+SW1(config)# interface fastEthernet 0/1
+SW1(config-if)# switchport mode access
 
----
+2️⃣ 啟用 Port Security
+SW1(config-if)# switchport port-security
 
+3️⃣ 限制最多允許的 MAC 數量（預設是 1）
+SW1(config-if)# switchport port-security maximum 1
+
+4️⃣ 啟用 Sticky MAC（自動學習並綁定）
+SW1(config-if)# switchport port-security mac-address sticky
+
+5️⃣ 選擇違規模式（Violation Mode）
+SW1(config-if)# switchport port-security violation {protect | restrict | shutdown}
 ## 🧠 三、違規模式（CCNA 必考！）
 
 |模式|封包是否丟掉|記錄 Log|介面是否關閉|備註|
@@ -117,10 +128,9 @@ show ip dhcp snooping binding
 
 ## 🧾 四、驗證指令（一定要會）
 
-`show port-security show port-security interface fa0/1 show running-config interface fa0/1`
-
----
-
+show port-security
+show port-security interface fa0/1
+show running-config interface fa0/1
 ## 🧹 五、修復方式（遇到 Shutdown 模式被關）
 
 如果介面被封鎖（err-disabled）：
@@ -139,5 +149,8 @@ show ip dhcp snooping binding
 「允許介面 Fa0/1 只接受一台 PC，若有第二台裝置接入則停用該埠。」
 
 ✅ 正確設定：
-
-`int fa0/1  switchport mode access  switchport port-security  switchport port-security maximum 1  switchport port-security violation shutdown`
+int fa0/1
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security violation shutdown
