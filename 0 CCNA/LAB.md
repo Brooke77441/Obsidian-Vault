@@ -1,4 +1,4 @@
-### NAT
+## NAT
 1️⃣ 指定 inside / outside
 
 `int g0/0  ip nat inside int s0/0/0  ip nat outside`
@@ -50,3 +50,19 @@
 ### 🧩 驗證指令：
 
 `show access-lists show ip interface`
+## Port Security
+switchport port-security mac-address sticky
+## DHCP Snooping
+1️⃣ 開啟 DHCP Snooping 全域功能
+SW1(config)# ip dhcp snooping
+2️⃣ 指定要保護的 VLAN
+SW1(config)# ip dhcp snooping vlan 10
+3️⃣ 設定信任埠（通往 DHCP Server 或上層 Switch）
+SW1(config-if)# interface gigabitEthernet 0/1
+SW1(config-if)# ip dhcp snooping trust
+4️⃣ 限制非信任埠可接受的封包速率（防 DoS）
+SW1(config-if)# interface gigabitEthernet 0/2
+SW1(config-if)# ip dhcp snooping limit rate 10
+### 🧾 驗證指令（必背兩個）
+
+`show ip dhcp snooping show ip dhcp snooping binding`
