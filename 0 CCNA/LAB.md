@@ -167,9 +167,9 @@ int fa0/1
 
 # 🐙 **3.4 Configure and verify single area OSPFv2**
 
-|類別|意思|指令|驗證方式|備註|
-|---|---|---|---|---|
-|**3.4.a Neighbor adjacencies**|建立 OSPF 鄰居關係|`router ospf 1`  <br>`network <IP> <Wildcard> area 0`|`show ip ospf neighbor`|兩台 router 的 **area、subnet mask、hello/dead timer** 必須一致|
-|**3.4.b Point-to-point**|通常是兩台 router 直連|`int s0/0/0`  <br>`ip ospf network point-to-point`（可選）|`show ip ospf interface`|若是 Serial 介面會自動判定為 point-to-point|
-|**3.4.c Broadcast (DR/BDR selection)**|多台 router 在同一網段時會選 DR / BDR|不需設定，但要知道原理|`show ip ospf neighbor` 看誰是 DR / BDR|**Priority 高者當 DR**，相同則比 **Router ID**|
-|**3.4.d Router ID**|唯一識別 OSPF router|`router ospf 1`  <br>`router-id 1.1.1.1`|`show ip ospf`|若沒設定，會自動取最高 loopback IP；再沒就最高實體介面 IP|
+| 類別                                     | 意思                          | 指令                                                     | 驗證方式                                 | 備註                                                     |
+| -------------------------------------- | --------------------------- | ------------------------------------------------------ | ------------------------------------ | ------------------------------------------------------ |
+| **3.4.a Neighbor adjacencies**         | 建立 OSPF 鄰居關係                | `router ospf 1`  <br>`network <IP> <Wildcard> area 0`  | `show ip ospf neighbor`              | 兩台 router 的 **area、subnet mask、hello/dead timer** 必須一致 |
+| **3.4.b Point-to-point**               | 通常是兩台 router 直連             | `int s0/0/0`  <br>`ip ospf network point-to-point`（可選） | `show ip ospf interface`             | 若是 Serial 介面會自動判定為 point-to-point                      |
+| **3.4.c Broadcast (DR/BDR selection)** | 多台 router 在同一網段時會選 DR / BDR | 不需設定，但要知道原理                                            | `show ip ospf neighbor` 看誰是 DR / BDR | **Priority 高者當 DR**，相同則比 **Router ID**                 |
+| **3.4.d Router ID**                    | 唯一識別 OSPF router            | `router ospf 1`  <br>`router-id 1.1.1.1`               | `show ip ospf`                       | 若沒設定，會自動取最高 loopback IP；再沒就最高實體介面 IP                   |
