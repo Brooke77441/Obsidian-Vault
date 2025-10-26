@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "自動化工具"
             }
+          },
+          {
+            "id": "3834f69a62a45184",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.14"
+              },
+              "icon": "lucide-book-up",
+              "title": "發行記錄 1.9.14"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -175,7 +188,7 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "f75f9a06c9f3876b",
+  "active": "3834f69a62a45184",
   "lastOpenFiles": [
     "0 CCNA/PLANE.md",
     "0 CCNA/CHAT.md",
