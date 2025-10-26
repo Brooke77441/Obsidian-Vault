@@ -154,3 +154,22 @@ int fa0/1
  switchport port-security
  switchport port-security maximum 1
  switchport port-security violation shutdown
+# 🧭 **3.3 Configure and verify IPv4 and IPv6 static routing**
+
+|類別|意思|指令|驗證方式|備註|
+|---|---|---|---|---|
+|**3.3.a Default route**|沒有更特定路由時走的預設路線|`ip route 0.0.0.0 0.0.0.0 <next-hop>`  <br>`ipv6 route ::/0 <next-hop>`|`show ip route` / `show ipv6 route`|通常在接外網或 ISP 的 router 上設定|
+|**3.3.b Network route**|指向整個網段的靜態路由|`ip route 192.168.2.0 255.255.255.0 10.0.0.2`|`show ip route`|最常見的 static route|
+|**3.3.c Host route**|指向單一主機（/32）|`ip route 192.168.2.5 255.255.255.255 10.0.0.2`|`show ip route`|表示只這台主機走該路|
+|**3.3.d Floating static**|備援路由（比 OSPF 度量值高）|`ip route 0.0.0.0 0.0.0.0 10.0.0.2 10`|`show ip route`|最後的數字是 **AD**（Administrative Distance），越高越不優先|
+
+---
+
+# 🐙 **3.4 Configure and verify single area OSPFv2**
+
+|類別|意思|指令|驗證方式|備註|
+|---|---|---|---|---|
+|**3.4.a Neighbor adjacencies**|建立 OSPF 鄰居關係|`router ospf 1`  <br>`network <IP> <Wildcard> area 0`|`show ip ospf neighbor`|兩台 router 的 **area、subnet mask、hello/dead timer** 必須一致|
+|**3.4.b Point-to-point**|通常是兩台 router 直連|`int s0/0/0`  <br>`ip ospf network point-to-point`（可選）|`show ip ospf interface`|若是 Serial 介面會自動判定為 point-to-point|
+|**3.4.c Broadcast (DR/BDR selection)**|多台 router 在同一網段時會選 DR / BDR|不需設定，但要知道原理|`show ip ospf neighbor` 看誰是 DR / BDR|**Priority 高者當 DR**，相同則比 **Router ID**|
+|**3.4.d Router ID**|唯一識別 OSPF router|`router ospf 1`  <br>`router-id 1.1.1.1`|`show ip ospf`|若沒設定，會自動取最高 loopback IP；再沒就最高實體介面 IP|
