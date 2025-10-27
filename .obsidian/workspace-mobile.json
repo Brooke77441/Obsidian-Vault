@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 CCNA/NAT.md",
+                "file": "0 CCNA/Layer 2 Security.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NAT"
+              "title": "Layer 2 Security"
             }
           }
         ]
@@ -165,10 +165,12 @@
   },
   "active": "0d45130753612b51",
   "lastOpenFiles": [
-    "0 CCNA/LAB.md",
-    "0 CCNA/NAT.md",
-    "IP.md",
+    "0 CCNA/PLANE.md",
+    "0 CCNA/Syslog.md",
     "0 CCNA/TCP&UDP.md",
+    "0 CCNA/NAT.md",
+    "0 CCNA/LAB.md",
+    "IP.md",
     "0 CCNA/QoS.md",
     "0 CCNA/IPv6 必背.md",
     "/IP.md",
@@ -181,7 +183,6 @@
     "0 CCNA/ACL.md",
     "0 CCNA/38-DNS.md",
     "0 CCNA/37-NTP.md",
-    "0 CCNA/PLANE.md",
     "0 CCNA/JSON.md",
     "PORT.md",
     "0 CCNA/自動化工具.md",
@@ -201,7 +202,6 @@
     "Pasted image 20250923234531.png",
     "Pasted image 20250907171659.png",
     "Pasted image 20250907171627.png",
-    "/0 CCNA/虛擬化.md",
     "/1 圖檔",
     "1234"
   ]
