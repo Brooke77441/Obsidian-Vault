@@ -24,3 +24,9 @@ base64 data.txt -d
 
 xxd -r data.txt > data
 還原hexdump
+
+解壓縮:
+gzip   ->  gunzip file.gz
+bzip2  ->  bunzip2 file.bz2
+tar    ->  tar xf file.tar
+解壓縮前要mv給他副檔名
