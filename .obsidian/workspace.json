@@ -11,17 +11,56 @@
             "id": "f75f9a06c9f3876b",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "1 圖檔/Pasted image 20250907171627.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20250907171627"
+            }
+          },
+          {
+            "id": "148789b99bf379a9",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "IMG_9169.jpeg"
+              },
+              "icon": "lucide-image",
+              "title": "IMG_9169"
+            }
+          },
+          {
+            "id": "984451f736cb5367",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "IP.md",
+                "file": "Linux.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IP"
+              "title": "Linux"
+            }
+          },
+          {
+            "id": "74f657c2ca4d73d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linux.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Linux"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -175,45 +214,46 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "f75f9a06c9f3876b",
+  "active": "74f657c2ca4d73d5",
   "lastOpenFiles": [
+    "CCP.md",
+    "Linux.md",
+    "IMG_9169.jpeg",
+    "IP.md",
+    "Interview.md",
+    "0 CCNA/PORT.md",
+    "1 圖檔/Pasted image 20250923234453.png",
+    "1 圖檔/Pasted image 20250907213757.png",
+    "1 圖檔/Pasted image 20250923234531.png",
+    "1 圖檔/Pasted image 20250907171627.png",
+    "1 圖檔/Pasted image 20250711180053.png",
+    "1 圖檔/Pasted image 20250907171446.png",
+    "0 CCNA/37-NTP.md",
+    "Linux",
+    "0 CCNA/未命名",
     "0 CCNA/LAB.md",
     "0 CCNA/虛擬化.md",
     "0 CCNA/自動化工具.md",
-    "IP.md",
     "0 CCNA/PLANE.md",
     "0 CCNA/CHAT.md",
     "0 CCNA/IPv6 必背.md",
     "0 CCNA/Layer 2 Security.md",
     "0 CCNA/ACL.md",
     "0 CCNA/NAT.md",
-    "0 CCNA/37-NTP.md",
     "0 CCNA/38-DNS.md",
     "0 CCNA/CDP&LLDP.md",
-    "Pasted image 20250711180053.png",
-    "Pasted image 20250907171446.png",
-    "IMG_9169.jpeg",
     "0 CCNA/STP.md",
-    "Interview.md",
     "0 CCNA/JSON.md",
     "0 CCNA/IPv6.md",
-    "Pasted image 20250923234531.png",
-    "Pasted image 20250923234453.png",
     "0 CCNA/FHRPs.md",
     "0 CCNA/OSPF.md",
-    "PORT.md",
-    "Pasted image 20250907224336.png",
-    "未命名.md",
-    "Pasted image 20250907213757.png",
-    "未命名",
-    "Pasted image 20250907174321.png",
-    "Pasted image 20250907171659.png",
-    "Pasted image 20250907171638.png",
+    "1 圖檔/Pasted image 20250907224336.png",
+    "1 圖檔/Pasted image 20250907174321.png",
+    "1 圖檔/Pasted image 20250907171659.png",
     "0 CCNA/QoS.md",
     "0 CCNA/Syslog.md",
     "0 CCNA/TCP&UDP.md",
     "2025-07-10.md",
-    "0 CCNA/FTP & TFTP.md",
     "未命名.canvas",
     "CCNA/未命名.canvas",
     "1 圖檔",
