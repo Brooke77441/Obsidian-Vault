@@ -18,3 +18,6 @@ uniq -d 顯示 _只出現多次_ 的行
 
 strings
 cat不能顯示的binary file要用strings
+
+base64 data.txt -d
+解碼
