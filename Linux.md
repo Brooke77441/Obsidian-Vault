@@ -13,3 +13,8 @@ sort data.txt
 uniq -u
 uniq = 只看「相鄰」的重複行  
 `-u` = **只顯示沒有重複的那一行**
+
+uniq -d 顯示 _只出現多次_ 的行
+
+strings
+cat不能顯示的binary file要用strings
