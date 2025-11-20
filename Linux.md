@@ -21,3 +21,6 @@ cat不能顯示的binary file要用strings
 
 base64 data.txt -d
 解碼
+
+xxd -r data.txt > data
+還原hexdump
