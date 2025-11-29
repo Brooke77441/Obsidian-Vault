@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IP.md",
+                "file": "Linux/權限.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IP"
+              "title": "權限"
             }
           }
         ]
@@ -163,8 +163,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "095e4d93bbcfe613",
+  "active": "0d45130753612b51",
   "lastOpenFiles": [
+    "CCP/資安.md",
+    "CCP/7個R.md",
+    "CCP/節點.md",
+    "CCP/遷移.md",
+    "CCP/CAF.md",
+    "CCP",
+    "/CCP/遷移.md",
+    "/CCP/資安.md",
+    "/CCP/節點.md",
+    "/CCP/CAF.md",
+    "/CCP/7個R.md",
+    "/CCP",
+    "IP.md",
     "Linux/Bandit.md",
     "Linux/權限.md",
     "Linux",
@@ -194,17 +207,6 @@
     "0 CCNA/TCP&UDP.md",
     "0 CCNA/PLANE.md",
     "0 CCNA/Layer 2 Security.md",
-    "0 CCNA/37-NTP.md",
-    "0 CCNA/38-DNS.md",
-    "0 CCNA/虛擬化.md",
-    "0 CCNA/FHRPs.md",
-    "0 CCNA/QoS.md",
-    "0 CCNA/自動化工具.md",
-    "0 CCNA/JSON.md",
-    "0 CCNA/CHAT.md",
-    "0 CCNA/LAB.md",
-    "0 CCNA/IPv6 必背.md",
-    "IP.md",
     "1234"
   ]
 }
