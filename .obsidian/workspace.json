@@ -65,12 +65,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CCP/資安.md",
+                "file": "CCP/CAF.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "資安"
+              "title": "CAF"
             }
           }
         ],
@@ -230,8 +230,9 @@
   },
   "active": "4ebc7528f381a991",
   "lastOpenFiles": [
-    "CCP/7個R.md",
     "CCP/資安.md",
+    "CCP/CAF.md",
+    "CCP/7個R.md",
     "CCP/節點.md",
     "CCP",
     "Linux/權限.md",
@@ -269,7 +270,6 @@
     "1 圖檔/Pasted image 20250907224336.png",
     "1 圖檔/Pasted image 20250907174321.png",
     "1 圖檔/Pasted image 20250907171659.png",
-    "0 CCNA/QoS.md",
     "未命名.canvas",
     "CCNA/未命名.canvas",
     "1 圖檔",
