@@ -65,12 +65,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CCP/CAF.md",
+                "file": "CCP/遷移.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CAF"
+              "title": "遷移"
             }
           }
         ],
@@ -230,8 +230,9 @@
   },
   "active": "4ebc7528f381a991",
   "lastOpenFiles": [
-    "CCP/資安.md",
     "CCP/CAF.md",
+    "CCP/遷移.md",
+    "CCP/資安.md",
     "CCP/7個R.md",
     "CCP/節點.md",
     "CCP",
@@ -266,7 +267,6 @@
     "0 CCNA/JSON.md",
     "0 CCNA/IPv6.md",
     "0 CCNA/FHRPs.md",
-    "0 CCNA/OSPF.md",
     "1 圖檔/Pasted image 20250907224336.png",
     "1 圖檔/Pasted image 20250907174321.png",
     "1 圖檔/Pasted image 20250907171659.png",
