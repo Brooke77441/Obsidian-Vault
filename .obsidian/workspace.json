@@ -65,12 +65,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CCP/未命名.md",
+                "file": "CCP/自動化.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "自動化"
             }
           }
         ],
@@ -231,7 +231,7 @@
   "active": "4ebc7528f381a991",
   "lastOpenFiles": [
     "CCP/遷移.md",
-    "CCP/未命名.md",
+    "CCP/自動化.md",
     "CCP/CAF.md",
     "CCP/資安.md",
     "CCP/7個R.md",
