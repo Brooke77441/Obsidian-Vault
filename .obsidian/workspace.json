@@ -77,12 +77,14 @@
             "id": "60f507c7d9b550f5",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.11.5"
+                "file": "SAA/DR.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "發行記錄 1.11.5"
+              "icon": "lucide-file",
+              "title": "DR"
             }
           }
         ],
@@ -242,6 +244,7 @@
   },
   "active": "60f507c7d9b550f5",
   "lastOpenFiles": [
+    "SAA/DR.md",
     "SAA/Fan out.md",
     "SAA/Cognito.md",
     "SAA/S3.md",
@@ -279,7 +282,6 @@
     "0 CCNA/IPv6 必背.md",
     "0 CCNA/Layer 2 Security.md",
     "0 CCNA/ACL.md",
-    "0 CCNA/NAT.md",
     "1 圖檔/Pasted image 20250907224336.png",
     "1 圖檔/Pasted image 20250907174321.png",
     "1 圖檔/Pasted image 20250907171659.png",
