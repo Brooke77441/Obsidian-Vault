@@ -65,16 +65,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SAA/S3.md",
+                "file": "SAA/Cognito.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "S3"
+              "title": "Cognito"
+            }
+          },
+          {
+            "id": "60f507c7d9b550f5",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.11.5"
+              },
+              "icon": "lucide-book-up",
+              "title": "發行記錄 1.11.5"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -228,10 +240,12 @@
       "command-palette:開啟命令面板": false
     }
   },
-  "active": "4ebc7528f381a991",
+  "active": "60f507c7d9b550f5",
   "lastOpenFiles": [
-    "SAA/KMS.md",
+    "SAA/Fan out.md",
+    "SAA/Cognito.md",
     "SAA/S3.md",
+    "SAA/KMS.md",
     "CCP/7個R.md",
     "SAA",
     "CCP/自動化.md",
@@ -266,8 +280,6 @@
     "0 CCNA/Layer 2 Security.md",
     "0 CCNA/ACL.md",
     "0 CCNA/NAT.md",
-    "0 CCNA/38-DNS.md",
-    "0 CCNA/CDP&LLDP.md",
     "1 圖檔/Pasted image 20250907224336.png",
     "1 圖檔/Pasted image 20250907174321.png",
     "1 圖檔/Pasted image 20250907171659.png",
