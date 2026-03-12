@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SAA/Fan out.md",
+                "file": "0 CCNA/Syslog.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fan out"
+              "title": "Syslog"
             }
           }
         ]
@@ -40,7 +40,7 @@
             "autoReveal": false
           },
           "icon": "lucide-folder-closed",
-          "title": "Files"
+          "title": "檔案瀏覽器"
         }
       },
       {
@@ -163,14 +163,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0d45130753612b51",
+  "active": "095e4d93bbcfe613",
   "lastOpenFiles": [
+    "DCO/必背.md",
+    "DCO/未命名.md",
+    "DCO",
+    "/DCO/未命名.md",
+    "/DCO/必背.md",
+    "/DCO",
+    "0 CCNA/NAT.md",
+    "0 CCNA/PORT.md",
+    "0 CCNA/TCP&UDP.md",
+    "SAA/Fan out.md",
     "SAA/DR.md",
     "CCP/自動化.md",
     "CCP/CAF.md",
     "SAA/硬碟.md",
     "SAA/Cognito.md",
-    "SAA/Fan out.md",
     "SAA/KMS.md",
     "SAA/S3.md",
     "CCP/儲存.md",
@@ -186,15 +195,8 @@
     "CCP/節點.md",
     "CCP/資安.md",
     "CCP/遷移.md",
-    "/CCP/自動化.md",
-    "/CCP/儲存.md",
     "/CCP",
-    "Linux/權限.md",
     "CCP",
-    "/CCP/遷移.md",
-    "/CCP/資安.md",
-    "/CCP/節點.md",
-    "/CCP/CAF.md",
     "Linux",
     "/Linux",
     "1 圖檔/Pasted image 20250907171446.png",
@@ -208,7 +210,6 @@
     "1 圖檔/Pasted image 20250907171508.png",
     "1 圖檔/Pasted image 20250923234453.png",
     "/1 圖檔",
-    "/0 CCNA",
-    "1234"
+    "/0 CCNA"
   ]
 }
