@@ -25,12 +25,14 @@
             "id": "1676d11df69f8b10",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.12.4"
+                "file": "0 CCNA/STP.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "發行記錄 1.12.4"
+              "icon": "lucide-file",
+              "title": "STP"
             }
           }
         ],
@@ -190,6 +192,8 @@
   },
   "active": "1676d11df69f8b10",
   "lastOpenFiles": [
+    "0 CCNA/自動化工具.md",
+    "0 CCNA/38-DNS.md",
     "DCO/未命名.md",
     "DCO/RXTX.md",
     "DCO/必背.md",
@@ -227,8 +231,6 @@
     "0 CCNA/未命名",
     "0 CCNA/LAB.md",
     "0 CCNA/虛擬化.md",
-    "0 CCNA/自動化工具.md",
-    "0 CCNA/PLANE.md",
     "1 圖檔/Pasted image 20250907224336.png",
     "1 圖檔/Pasted image 20250907174321.png",
     "1 圖檔/Pasted image 20250907171659.png",
