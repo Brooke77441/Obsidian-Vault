@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SAA/S3.md",
+                "file": "CCP/7個R.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "S3"
+              "title": "7個R"
             }
           }
         ],
@@ -193,6 +193,7 @@
   "active": "1676d11df69f8b10",
   "lastOpenFiles": [
     "SAA/KMS.md",
+    "SAA/S3.md",
     "SAA/Fan out.md",
     "SAA/DR.md",
     "SAA/Cognito.md",
@@ -213,7 +214,6 @@
     "Linux/Bandit.md",
     "IP.md",
     "DCO",
-    "SAA/S3.md",
     "SAA",
     "CCP/遷移.md",
     "CCP/儲存.md",
