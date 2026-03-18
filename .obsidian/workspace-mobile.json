@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DCO/未命名.md",
+                "file": "DCO/必背.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "必背"
             }
           }
         ]
@@ -165,10 +165,10 @@
   },
   "active": "0d45130753612b51",
   "lastOpenFiles": [
+    "DCO/未命名.md",
     "DCO/必背.md",
     "/DCO/必背.md",
     "/DCO",
-    "DCO/未命名.md",
     "0 CCNA/Syslog.md",
     "DCO",
     "/DCO/未命名.md",
